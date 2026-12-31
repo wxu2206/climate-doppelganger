@@ -118,3 +118,7 @@ See the [final readiness checklist](docs/submission-readiness.md), [submission-f
 ## Submission package
 
 The [submission package](submission/README.md) contains the required [seven-slide Project Demo](submission/presentation/climate-doppelganger.pdf), editable PPTX, authentic application screenshots, extended supporting recording, submission text, attribution, and deployment handoff. Team: **Team Name Team**; member: **William Xu**. The supplied Universal Event deadline is November 15, 2026, 11:59 p.m. America/Vancouver (November 16, 06:59 UTC). See [rule evidence](submission/requirements.md) and the [human-action checklist](submission/final-checklist.md).
+
+## Optional Sentry error reporting
+
+Error reporting is off by default. For an authorized production build, provide the public project DSN as `VITE_SENTRY_DSN` and optionally the Git commit SHA as `VITE_SENTRY_RELEASE`. No authentication token belongs in a Vite environment variable. The CSP permits only the provisioned Sentry ingestion host. The SDK sends a fixed exception description and same-origin application bundle stack positions; it does not send uploads, document text, filenames, input values, request data, cookies, breadcrumbs, recordings, logs, metrics, or traces. No source maps are uploaded. A production build with a configured DSN must be verified using a controlled staging exception and the outgoing event before approving rollout.
